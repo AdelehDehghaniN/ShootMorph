@@ -1,6 +1,6 @@
 # DOI
 [![DOI](https://zenodo.org/badge/github/1453868310.svg)](https://doi.org/10.5281/zenodo.24830280)
-# Shoot-Traits
+# ShootMorph
 # Automated Plant Phenotyping GUIs 🌱
 
 A collection of Python-based graphical user interfaces (GUIs) for automated plant phenotyping. These tools facilitate the extraction of rosette- and leaf-level morphological traits from plant images using image processing and segmentation techniques.
