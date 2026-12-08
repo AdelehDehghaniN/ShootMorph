@@ -1,5 +1,4 @@
-# DOI
-[![DOI](https://zenodo.org/badge/github/1453868310.svg)](https://doi.org/10.5281/zenodo.24830280)
+<a href="https://doi.org/10.5281/zenodo.24830280"><img src="https://zenodo.org/badge/github/1453868310.svg" alt="DOI"></a>
 # ShootMorph
 # Automated Plant Phenotyping GUIs 🌱
 
