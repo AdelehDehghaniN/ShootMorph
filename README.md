@@ -50,13 +50,13 @@ See `requirements.txt` for the complete list of dependencies.
 **Step 1. Clone the repository**
 
 ```bash
-git clone https://github.com/AdelehDehghaniN/Shoot-Traits.git
+git clone [https://github.com/AdelehDehghaniN/ShootMorph.git]
 ```
 
 **Step 2. Navigate to the project directory**
 
 ```bash
-cd Shoot-Traits
+cd ShootMorph
 ```
 
 **Step 3. Create a virtual environment (recommended)**
